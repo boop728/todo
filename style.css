@@ -1,0 +1,106 @@
+
+/* 情報デザインの改善前教材：意図的に装飾をほとんど付けていません。 */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: white;
+  color: black;
+}
+
+.app { max-width: 650px; }
+.app-header { display: flex; align-items: center; gap: 8px; }
+.app-icon { width: 32px; height: 32px; }
+h1 { font-size: 24px; }
+h2 { font-size: 18px; margin-bottom: 4px; }
+.todo-form { margin: 20px 0; }
+.todo-form label { display: block; margin-bottom: 4px; }
+
+.form-row {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.form-row input {
+  width: 230px;
+  max-width: 65%;
+}
+
+.form-row select {
+  padding: 6px;
+}
+
+/* 締め切り日の入力欄 */
+.deadline-row {
+  margin-top: 12px;
+}
+
+.deadline-row input {
+  padding: 6px;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.section-heading { margin-top: 24px; }
+.todo-list { padding-left: 22px; }
+.todo-item { margin: 10px 0; }
+
+.todo-text {
+  display: inline-block;
+  vertical-align: middle;
+  max-width: 72%;
+  overflow-wrap: anywhere;
+}
+
+.completed .todo-text {
+  text-decoration: line-through;
+}
+
+/* 優先順位の表示 */
+.priority-badge {
+  display: inline-block;
+  padding: 3px 7px;
+  margin: 0 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.priority-high {
+  background-color: #ffcccc;
+  color: #cc0000;
+}
+
+.priority-medium {
+  background-color: #ffe0b2;
+  color: #a65300;
+}
+
+.priority-low {
+  background-color: #cce5ff;
+  color: #0056a6;
+}
+
+/* 締め切り日の表示 */
+.due-date {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 12px;
+  color: #555;
+}
+
+.due-date.overdue {
+  color: red;
+  font-weight: bold;
+}
+
+.delete-button { margin-left: 8px; }
+footer { margin-top: 32px; font-size: 12px; }
+

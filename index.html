@@ -1,0 +1,53 @@
+
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToDo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <img class="app-icon" src="image/notebook.svg" alt="メモ帳">
+      <h1>ToDo</h1>
+    </header>
+
+    <form id="todo-form" class="todo-form">
+      <label for="todo-input">やること</label>
+      <div class="form-row">
+        <input id="todo-input" type="text" maxlength="100" required>
+
+        <select id="priority-select" aria-label="優先順位">
+          <option value="high">優先順位：高</option>
+          <option value="medium" selected>優先順位：中</option>
+          <option value="low">優先順位：低</option>
+        </select>
+
+        <button type="submit">追加</button>
+      </div>
+
+      <div class="deadline-row">
+        <label for="due-date">締め切り日</label>
+        <input id="due-date" type="date">
+      </div>
+    </form>
+
+    <section class="todo-section" aria-labelledby="todo-heading">
+      <div class="section-heading">
+        <h2 id="todo-heading">一覧</h2>
+      </div>
+
+      <ul id="todo-list" class="todo-list"></ul>
+
+      <p id="empty-message" class="empty-message">
+        ToDoはありません。
+      </p>
+    </section>
+
+    <footer>データはこのブラウザに保存されます。</footer>
+  </main>
+</body>
+</html>
